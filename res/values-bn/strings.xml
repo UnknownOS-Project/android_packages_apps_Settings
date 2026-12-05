@@ -311,8 +311,6 @@
     <string name="remove" msgid="1028414219245072102">"সরিয়ে দিন"</string>
     <string name="process" msgid="2614220641928709668">"প্রসেস করুন"</string>
     <string name="dismiss" msgid="7878176050401175851">"বাতিল করুন"</string>
-    <string name="settings_label" msgid="943294133671632976">"সেটিংস"</string>
-    <string name="settings_label_launcher" msgid="820982375501978609">"সেটিংস"</string>
     <string name="settings_shortcut" msgid="8548239727871847171">"সেটিংস শর্টকাট"</string>
     <string name="airplane_mode" msgid="3196085857882526817">"বিমান মোড"</string>
     <string name="wireless_networks_settings_title" msgid="8557542379234105369">"ওয়্যারলেস ও নেটওয়ার্ক"</string>

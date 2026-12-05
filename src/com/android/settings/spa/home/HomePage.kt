@@ -46,6 +46,6 @@ object HomePageProvider : SettingsPageProvider {
     }
 
     override fun getTitle(arguments: Bundle?): String {
-        return SpaEnvironmentFactory.instance.appContext.getString(R.string.settings_label)
+        return SpaEnvironmentFactory.instance.appContext.getString(R.string.u_settings_label)
     }
 }

@@ -311,8 +311,6 @@
     <string name="remove" msgid="1028414219245072102">"삭제"</string>
     <string name="process" msgid="2614220641928709668">"프로세스"</string>
     <string name="dismiss" msgid="7878176050401175851">"닫기"</string>
-    <string name="settings_label" msgid="943294133671632976">"설정"</string>
-    <string name="settings_label_launcher" msgid="820982375501978609">"설정"</string>
     <string name="settings_shortcut" msgid="8548239727871847171">"설정 바로가기"</string>
     <string name="airplane_mode" msgid="3196085857882526817">"비행기 모드"</string>
     <string name="wireless_networks_settings_title" msgid="8557542379234105369">"무선 및 네트워크 설정"</string>

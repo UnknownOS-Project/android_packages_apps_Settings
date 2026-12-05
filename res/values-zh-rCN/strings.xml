@@ -311,8 +311,6 @@
     <string name="remove" msgid="1028414219245072102">"移除"</string>
     <string name="process" msgid="2614220641928709668">"处理"</string>
     <string name="dismiss" msgid="7878176050401175851">"忽略"</string>
-    <string name="settings_label" msgid="943294133671632976">"设置"</string>
-    <string name="settings_label_launcher" msgid="820982375501978609">"设置"</string>
     <string name="settings_shortcut" msgid="8548239727871847171">"设置快捷方式"</string>
     <string name="airplane_mode" msgid="3196085857882526817">"飞行模式"</string>
     <string name="wireless_networks_settings_title" msgid="8557542379234105369">"无线和网络"</string>

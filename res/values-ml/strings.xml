@@ -311,8 +311,6 @@
     <string name="remove" msgid="1028414219245072102">"നീക്കം ചെയ്യൂ"</string>
     <string name="process" msgid="2614220641928709668">"പ്രോസസ് ചെയ്യുക"</string>
     <string name="dismiss" msgid="7878176050401175851">"ഡിസ്‌മിസ് ചെയ്യുക"</string>
-    <string name="settings_label" msgid="943294133671632976">"ക്രമീകരണം"</string>
-    <string name="settings_label_launcher" msgid="820982375501978609">"ക്രമീകരണം"</string>
     <string name="settings_shortcut" msgid="8548239727871847171">"ക്രമീകരണങ്ങളിലേയ്ക്ക്"</string>
     <string name="airplane_mode" msgid="3196085857882526817">"ഫ്ലൈറ്റ് മോഡ്"</string>
     <string name="wireless_networks_settings_title" msgid="8557542379234105369">"വയർലസ്സും നെറ്റ്‌വർക്കും"</string>

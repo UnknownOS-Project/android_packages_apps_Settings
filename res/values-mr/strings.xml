@@ -311,8 +311,6 @@
     <string name="remove" msgid="1028414219245072102">"काढून टाका"</string>
     <string name="process" msgid="2614220641928709668">"प्रक्रिया"</string>
     <string name="dismiss" msgid="7878176050401175851">"डिसमिस करा"</string>
-    <string name="settings_label" msgid="943294133671632976">"सेटिंग्ज"</string>
-    <string name="settings_label_launcher" msgid="820982375501978609">"सेटिंग्ज"</string>
     <string name="settings_shortcut" msgid="8548239727871847171">"सेटिंग्ज शॉर्टकट"</string>
     <string name="airplane_mode" msgid="3196085857882526817">"विमान मोड"</string>
     <string name="wireless_networks_settings_title" msgid="8557542379234105369">"वायरलेस आणि नेटवर्क"</string>

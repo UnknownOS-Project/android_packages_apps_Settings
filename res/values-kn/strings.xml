@@ -311,8 +311,6 @@
     <string name="remove" msgid="1028414219245072102">"ತೆಗೆದುಹಾಕಿ"</string>
     <string name="process" msgid="2614220641928709668">"ಪ್ರಕ್ರಿಯೆ"</string>
     <string name="dismiss" msgid="7878176050401175851">"ವಜಾಗೊಳಿಸಿ"</string>
-    <string name="settings_label" msgid="943294133671632976">"ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
-    <string name="settings_label_launcher" msgid="820982375501978609">"ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
     <string name="settings_shortcut" msgid="8548239727871847171">"ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಶಾರ್ಟ್‌ಕಟ್‌"</string>
     <string name="airplane_mode" msgid="3196085857882526817">"ಏರ್‌ಪ್ಲೇನ್ ಮೋಡ್"</string>
     <string name="wireless_networks_settings_title" msgid="8557542379234105369">"ವಯರ್‌ಲೆಸ್ &amp; ನೆಟ್‌ವರ್ಕ್‌ಗಳು"</string>

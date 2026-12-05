@@ -155,7 +155,7 @@ class SafetyCenterQsFragment : Fragment() {
             }
 
             findViewById<TextView>(R.id.toggle_sensor_name).apply {
-                text = getString(R.string.settings_label)
+                text = getString(R.string.u_settings_label)
                 isSelected = true
             }
             findViewById<View>(R.id.toggle_sensor_status).visibility = View.GONE

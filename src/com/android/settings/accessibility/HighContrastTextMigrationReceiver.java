@@ -128,7 +128,7 @@ public class HighContrastTextMigrationReceiver extends BroadcastReceiver {
     }
 
     private String getNotificationContentText(Context context) {
-        final String settingsAppName = context.getString(R.string.settings_label);
+        final String settingsAppName = context.getString(R.string.u_settings_label);
         return context.getString(
                 R.string.accessibility_notification_high_contrast_text_body_message,
                 settingsAppName);
@@ -156,7 +156,7 @@ public class HighContrastTextMigrationReceiver extends BroadcastReceiver {
                     R.string.accessibility_notification_high_contrast_text_action_open_settings;
             Notification.Action settingsAction = new Notification.Action.Builder(
                     /* icon= */ null,
-                    context.getString(actionResId, context.getString(R.string.settings_label)),
+                    context.getString(actionResId, context.getString(R.string.u_settings_label)),
                     actionPendingIntent
             ).build();
 

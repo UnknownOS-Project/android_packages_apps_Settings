@@ -311,8 +311,6 @@
     <string name="remove" msgid="1028414219245072102">"Odstranit"</string>
     <string name="process" msgid="2614220641928709668">"Zpracovat"</string>
     <string name="dismiss" msgid="7878176050401175851">"Zavřít"</string>
-    <string name="settings_label" msgid="943294133671632976">"Nastavení"</string>
-    <string name="settings_label_launcher" msgid="820982375501978609">"Nastavení"</string>
     <string name="settings_shortcut" msgid="8548239727871847171">"Zástupce nastavení"</string>
     <string name="airplane_mode" msgid="3196085857882526817">"Režim Letadlo"</string>
     <string name="wireless_networks_settings_title" msgid="8557542379234105369">"Bezdrátová připojení a sítě"</string>

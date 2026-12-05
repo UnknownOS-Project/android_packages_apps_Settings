@@ -155,7 +155,7 @@
 
     <application
             android:name=".SettingsApplication"
-            android:label="@string/settings_label"
+            android:label="@string/u_settings_label"
             android:icon="@drawable/ic_launcher_settings"
             android:theme="@style/Theme.Settings"
             android:hardwareAccelerated="true"
@@ -179,7 +179,7 @@
 
         <!-- Settings -->
         <activity android:name=".homepage.SettingsHomepageActivity"
-                  android:label="@string/settings_label_launcher"
+                  android:label="@string/u_settings_label_launcher"
                   android:theme="@style/Theme.Settings.Home"
                   android:taskAffinity="com.android.settings.root"
                   android:exported="true"
@@ -195,7 +195,7 @@
 
         <!-- Activity for launching deep link page in 2-pane. -->
         <activity android:name=".homepage.DeepLinkHomepageActivity"
-                  android:label="@string/settings_label_launcher"
+                  android:label="@string/u_settings_label_launcher"
                   android:theme="@style/Theme.Settings.Home"
                   android:launchMode="singleTask"
                   android:exported="true"
@@ -212,7 +212,7 @@
         </activity>
 
         <activity android:name=".homepage.DeepLinkHomepageActivityInternal"
-                  android:label="@string/settings_label_launcher"
+                  android:label="@string/u_settings_label_launcher"
                   android:theme="@style/Theme.Settings.Home.NoAnimation"
                   android:taskAffinity=""
                   android:launchMode="singleTask"
@@ -225,7 +225,7 @@
 
         <!-- Alias for launcher activity only, as this belongs to each profile. -->
         <activity-alias android:name="Settings"
-                android:label="@string/settings_label_launcher"
+                android:label="@string/u_settings_label_launcher"
                 android:taskAffinity="com.android.settings.root"
                 android:exported="true"
                 android:targetActivity=".homepage.SettingsHomepageActivity">
