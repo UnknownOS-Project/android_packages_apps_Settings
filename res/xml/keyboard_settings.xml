@@ -50,14 +50,6 @@
             android:title="@string/spellcheckers_settings_title"
             android:persistent="false"
             android:fragment="com.android.settings.inputmethod.SpellCheckersSettings" />
-
-        <!-- User dictionary preference title and fragment will be set programmatically. -->
-        <Preference
-            android:key="key_user_dictionary_settings"
-            android:title="@string/user_dict_settings_title"
-            android:summary="@string/user_dict_settings_summary"
-            android:fragment="com.android.settings.inputmethod.UserDictionaryList"
-            settings:controller="com.android.settings.language.UserDictionaryPreferenceController" />
     </PreferenceCategory>
 
     <lineageos.preference.LineageSecureSettingSwitchPreference
@@ -84,12 +76,5 @@
             android:fragment="com.android.settings.inputmethod.SpellCheckersSettings"
             settings:forWork="true"
             settings:controller="com.android.settings.core.WorkPreferenceController" />
-
-        <Preference
-            android:key="user_dictionary_settings_for_work_pref"
-            android:title="@string/user_dict_settings_for_work_title"
-            android:fragment="com.android.settings.inputmethod.UserDictionaryList"
-            settings:forWork="true"
-            settings:controller="com.android.settings.inputmethod.SpellCheckerForWorkPreferenceController" />
     </com.android.settings.widget.WorkOnlyCategory>
 </PreferenceScreen>

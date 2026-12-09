@@ -138,8 +138,6 @@ import com.android.settings.inputmethod.NewKeyboardLayoutEnabledLocalesFragment;
 import com.android.settings.inputmethod.PhysicalKeyboardFragment;
 import com.android.settings.inputmethod.SpellCheckersSettings;
 import com.android.settings.inputmethod.TouchpadAndMouseSettings;
-import com.android.settings.inputmethod.UserDictionaryList;
-import com.android.settings.inputmethod.UserDictionarySettings;
 import com.android.settings.language.LanguageAndRegionSettings;
 import com.android.settings.localepicker.AppLocalePickerFragment;
 import com.android.settings.localepicker.LocaleListEditor;
@@ -254,8 +252,6 @@ public class SettingsGateway {
             NewKeyboardLayoutEnabledLocalesFragment.class.getName(),
             TouchpadAndMouseSettings.class.getName(),
             SpellCheckersSettings.class.getName(),
-            UserDictionaryList.class.getName(),
-            UserDictionarySettings.class.getName(),
             DisplaySettings.class.getName(),
             MyDeviceInfoFragment.class.getName(),
             ModuleLicensesDashboard.class.getName(),

@@ -1479,39 +1479,6 @@
         </activity>
 
         <activity
-            android:name="Settings$UserDictionarySettingsActivity"
-            android:exported="true"
-            android:label="@string/user_dict_settings_title">
-            <intent-filter android:priority="1">
-                <action android:name="android.settings.USER_DICTIONARY_SETTINGS" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.DEFAULT" />
-                <category android:name="android.intent.category.VOICE_LAUNCH" />
-            </intent-filter>
-            <meta-data android:name="com.android.settings.FRAGMENT_CLASS"
-                android:value="com.android.settings.inputmethod.UserDictionaryList" />
-            <meta-data android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
-                       android:value="@string/menu_key_system"/>
-        </activity>
-
-        <activity android:name=".inputmethod.UserDictionaryAddWordActivity"
-                  android:visibleToInstantApps="true"
-                  android:label="@string/user_dict_settings_title"
-                  android:theme="@*android:style/Theme.DeviceDefault.Settings.Dialog.NoActionBar"
-                  android:windowSoftInputMode="stateVisible"
-                  android:noHistory="true"
-                  android:exported="true"
-                  android:excludeFromRecents="true">
-            <intent-filter android:priority="1">
-                <action android:name="com.android.settings.USER_DICTIONARY_INSERT" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </activity>
-
-        <activity
             android:name="Settings$ModesSettingsActivity"
             android:label="@string/zen_modes_list_title"
             android:icon="@*android:drawable/ic_zen_priority_modes"

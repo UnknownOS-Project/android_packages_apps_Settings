@@ -16,7 +16,6 @@
 
 package com.android.settings.inputmethod;
 
-import static android.app.admin.DevicePolicyResources.Strings.Settings.PERSONAL_DICTIONARY_FOR_WORK;
 import static android.app.admin.DevicePolicyResources.Strings.Settings.SPELL_CHECKER_FOR_WORK;
 import static android.app.admin.DevicePolicyResources.Strings.Settings.WORK_PROFILE_KEYBOARDS_AND_TOOLS;
 
@@ -71,9 +70,6 @@ public class KeyboardSettings extends DashboardFragment {
         replaceEnterpriseStringTitle("spellcheckers_settings_for_work_pref",
                 SPELL_CHECKER_FOR_WORK,
                 R.string.spellcheckers_settings_for_work_title);
-        replaceEnterpriseStringTitle("user_dictionary_settings_for_work_pref",
-                PERSONAL_DICTIONARY_FOR_WORK,
-                R.string.user_dict_settings_for_work_title);
     }
 
     @Override
