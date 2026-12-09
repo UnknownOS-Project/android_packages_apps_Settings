@@ -1478,6 +1478,21 @@
             </intent-filter>
         </activity>
 
+        <!-- UnknownOS: Text replacement, in place of the personal dictionary -->
+        <activity
+            android:name="Settings$TextReplacementActivity"
+            android:exported="true"
+            android:label="@string/text_replacement_title">
+            <intent-filter android:priority="1">
+                <action android:name="android.settings.USER_DICTIONARY_SETTINGS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.android.settings.unknown.TextReplacementSettings" />
+            <meta-data android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
+                       android:value="@string/menu_key_unknown_features"/>
+        </activity>
+
         <activity
             android:name="Settings$ModesSettingsActivity"
             android:label="@string/zen_modes_list_title"

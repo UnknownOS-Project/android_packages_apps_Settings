@@ -27,4 +27,24 @@
     <string name="unknown_features_source_summary" translatable="false">github.com/UnknownOS-Project</string>
     <string name="unknown_features_website_title">Website</string>
     <string name="unknown_features_website_summary" translatable="false">unknownos-project.github.io</string>
+    <!-- UnknownOS: Text replacement -->
+    <string name="unknown_features_typing_category">Typing</string>
+    <string name="text_replacement_title">Text replacement</string>
+    <string name="text_replacement_summary">Type a shortcut and it becomes a phrase</string>
+    <string name="text_replacement_intro">Type a shortcut and press space or punctuation, and the keyboard replaces it with the phrase. For example, @@ can become your email address. Works with the UnknownOS keyboard.</string>
+    <string name="text_replacement_add">Add text replacement</string>
+    <string name="text_replacement_edit">Edit text replacement</string>
+    <string name="text_replacement_list_title">Your replacements</string>
+    <string name="text_replacement_phrase">Phrase</string>
+    <string name="text_replacement_phrase_hint">e.g. name@example.com</string>
+    <string name="text_replacement_shortcut">Shortcut</string>
+    <string name="text_replacement_shortcut_hint">e.g. @@</string>
+    <string name="text_replacement_save">Save</string>
+    <string name="text_replacement_delete">Delete</string>
+    <string name="text_replacement_error_phrase_empty">Enter a phrase</string>
+    <string name="text_replacement_error_shortcut_empty">Enter a shortcut</string>
+    <string name="text_replacement_error_shortcut_space">A shortcut can\'t contain spaces</string>
+    <string name="text_replacement_error_shortcut_long">A shortcut can have up to <xliff:g id="count">%d</xliff:g> characters</string>
+    <string name="text_replacement_error_phrase_long">A phrase can have up to <xliff:g id="count">%d</xliff:g> characters</string>
+    <string name="text_replacement_error_shortcut_exists">This shortcut already exists</string>
 </resources>

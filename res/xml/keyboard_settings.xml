@@ -50,6 +50,13 @@
             android:title="@string/spellcheckers_settings_title"
             android:persistent="false"
             android:fragment="com.android.settings.inputmethod.SpellCheckersSettings" />
+
+        <!-- UnknownOS: Text replacement, in place of the personal dictionary -->
+        <Preference
+            android:key="text_replacement"
+            android:title="@string/text_replacement_title"
+            android:summary="@string/text_replacement_summary"
+            android:fragment="com.android.settings.unknown.TextReplacementSettings" />
     </PreferenceCategory>
 
     <lineageos.preference.LineageSecureSettingSwitchPreference

@@ -27,6 +27,17 @@
         settings:searchable="false"/>
 
     <PreferenceCategory
+        android:key="unknown_features_typing_category"
+        android:title="@string/unknown_features_typing_category">
+
+        <Preference
+            android:key="unknown_features_text_replacement"
+            android:title="@string/text_replacement_title"
+            android:summary="@string/text_replacement_summary"
+            android:fragment="com.android.settings.unknown.TextReplacementSettings"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="unknown_features_about_category"
         android:title="@string/unknown_features_about_category">
 

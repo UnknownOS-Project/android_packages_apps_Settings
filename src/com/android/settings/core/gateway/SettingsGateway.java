@@ -205,6 +205,7 @@ import com.android.settings.system.ResetDashboardFragment;
 import com.android.settings.system.ShadePanelsFragment;
 import com.android.settings.system.SystemDashboardFragment;
 import com.android.settings.tts.TextToSpeechSettings;
+import com.android.settings.unknown.TextReplacementSettings;
 import com.android.settings.users.UserSettings;
 import com.android.settings.vpn2.VpnSettings;
 import com.android.settings.wallpaper.WallpaperTypeSettings;
@@ -252,6 +253,7 @@ public class SettingsGateway {
             NewKeyboardLayoutEnabledLocalesFragment.class.getName(),
             TouchpadAndMouseSettings.class.getName(),
             SpellCheckersSettings.class.getName(),
+            TextReplacementSettings.class.getName(),
             DisplaySettings.class.getName(),
             MyDeviceInfoFragment.class.getName(),
             ModuleLicensesDashboard.class.getName(),
