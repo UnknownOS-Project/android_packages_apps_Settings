@@ -70,6 +70,13 @@
         android:order="-1"
         android:key="privacy_category"
         android:title="@string/privacy_header">
+        <!-- UnknownOS: Network access -->
+        <Preference
+            android:key="unknown_network_access"
+            android:title="@string/network_access_title"
+            android:summary="@string/network_access_summary"
+            android:fragment="com.android.settings.unknown.NetworkAccessSettings"/>
+
         <!-- Accessibility usage -->
         <Preference
             android:key="privacy_accessibility_usage"

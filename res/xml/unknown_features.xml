@@ -27,6 +27,17 @@
         settings:searchable="false"/>
 
     <PreferenceCategory
+        android:key="unknown_features_privacy_category"
+        android:title="@string/unknown_features_privacy_category">
+
+        <Preference
+            android:key="unknown_features_network_access"
+            android:title="@string/network_access_title"
+            android:summary="@string/network_access_summary"
+            android:fragment="com.android.settings.unknown.NetworkAccessSettings"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="unknown_features_typing_category"
         android:title="@string/unknown_features_typing_category">
 

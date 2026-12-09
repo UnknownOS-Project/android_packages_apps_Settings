@@ -27,6 +27,23 @@
     <string name="unknown_features_source_summary" translatable="false">github.com/UnknownOS-Project</string>
     <string name="unknown_features_website_title">Website</string>
     <string name="unknown_features_website_summary" translatable="false">unknownos-project.github.io</string>
+    <!-- UnknownOS: Network access -->
+    <string name="unknown_features_privacy_category">Privacy</string>
+    <string name="network_access_title">Network access</string>
+    <string name="network_access_summary">Choose which apps can use the internet</string>
+    <string name="network_access_intro">Choose which apps can use the internet over Wi\u2011Fi, mobile data and VPN. A blocked app can\'t send or receive anything over the network. System apps aren\'t listed.</string>
+    <string name="network_access_ask_title">Ask for new apps</string>
+    <string name="network_access_ask_summary">New apps stay offline until you allow it, when you first open them</string>
+    <string name="network_access_apps_category">Apps</string>
+    <string name="network_access_no_apps">No installed apps use the internet</string>
+    <string name="network_access_allowed">Allowed</string>
+    <string name="network_access_blocked">Blocked</string>
+    <string name="network_access_pending">Blocked, not asked yet</string>
+    <string name="network_access_prompt_title">Allow <xliff:g id="app_name">%1$s</xliff:g> to access the internet?</string>
+    <string name="network_access_prompt_message">UnknownOS keeps new apps offline until you decide. You can change this anytime in Settings &gt; Unknown features &gt; Network access, or in the app\'s info.</string>
+    <string name="network_access_prompt_allow">Allow</string>
+    <string name="network_access_prompt_deny">Don\'t allow</string>
+
     <!-- UnknownOS: Text replacement -->
     <string name="unknown_features_typing_category">Typing</string>
     <string name="text_replacement_title">Text replacement</string>

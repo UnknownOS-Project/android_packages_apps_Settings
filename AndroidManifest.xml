@@ -1478,6 +1478,15 @@
             </intent-filter>
         </activity>
 
+        <!-- UnknownOS: Network access. Started only by the system, on the first launch of a
+             new app (ActivityStartInterceptor), so it is not exported. -->
+        <activity
+            android:name=".unknown.NetworkAccessPromptActivity"
+            android:theme="@*android:style/Theme.DeviceDefault.Dialog.Alert.DayNight"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:exported="false" />
+
         <!-- UnknownOS: Text replacement, in place of the personal dictionary -->
         <activity
             android:name="Settings$TextReplacementActivity"

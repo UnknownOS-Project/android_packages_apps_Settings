@@ -205,6 +205,7 @@ import com.android.settings.system.ResetDashboardFragment;
 import com.android.settings.system.ShadePanelsFragment;
 import com.android.settings.system.SystemDashboardFragment;
 import com.android.settings.tts.TextToSpeechSettings;
+import com.android.settings.unknown.NetworkAccessSettings;
 import com.android.settings.unknown.TextReplacementSettings;
 import com.android.settings.users.UserSettings;
 import com.android.settings.vpn2.VpnSettings;
@@ -254,6 +255,7 @@ public class SettingsGateway {
             TouchpadAndMouseSettings.class.getName(),
             SpellCheckersSettings.class.getName(),
             TextReplacementSettings.class.getName(),
+            NetworkAccessSettings.class.getName(),
             DisplaySettings.class.getName(),
             MyDeviceInfoFragment.class.getName(),
             ModuleLicensesDashboard.class.getName(),
