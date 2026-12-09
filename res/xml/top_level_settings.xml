@@ -51,6 +51,21 @@
             settings:controller="com.android.settings.connecteddevice.TopLevelConnectedDevicesPreferenceController"/>
     </PreferenceCategory>
 
+    <!-- UnknownOS: Unknown features, its own card after Connected devices -->
+    <PreferenceCategory
+        android:order="-125"
+        android:key="top_level_unknown_category"
+        android:layout="@layout/settingslib_expressive_untitled_preference_category">
+        <com.android.settings.widget.HomepagePreference
+            android:fragment="com.android.settings.unknown.UnknownFeaturesSettings"
+            android:icon="@drawable/ic_unknown_features_filled"
+            android:key="top_level_unknown_features"
+            android:order="-10"
+            android:title="@string/unknown_features_title"
+            android:summary="@string/unknown_features_summary"
+            settings:highlightableMenuKey="@string/menu_key_unknown_features"/>
+    </PreferenceCategory>
+
     <PreferenceCategory
         android:order="-120"
         android:key="top_level_personalize_category"
